@@ -1,6 +1,6 @@
 # Ex. No.   - PROTOTYPE PART MODEL DESIGN IN 3D PRINTER
 
-### DATE: 
+### DATE: 01/12/2026
 ## AIM: 
 ### To prototype the given part model design in 3D Printer.
 
@@ -19,10 +19,23 @@
 4. Check the model position and make sure it is properly placed on the build plate.
 <img width="1283" height="683" alt="image" src="https://github.com/user-attachments/assets/19e45122-0825-4d50-9a0c-2f60f068b432" />
 
+
+
+1. Open the model in Ultimaker Cura software.
+2. Click on the **Preview** option to view the model.
+3. Adjust the print settings like infill density, shell thickness and support.
+4. Check the print time and material usage, then click Save to Disk.
+
+ <img width="1207" height="683" alt="image" src="https://github.com/user-attachments/assets/03b52786-3955-4598-9a3f-ef6e02519571" />
+  
+
 ## Output:
 
-### Name:
-### Register Number:
+<img width="1208" height="691" alt="image" src="https://github.com/user-attachments/assets/a300ff6a-a8b3-49c0-9161-c19ce3619c0c" />
+
+
+### Name: Abhilash B
+### Register Number: 26017628
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
